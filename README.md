@@ -48,33 +48,6 @@
 
 </div>
 
-# GitHub Trophies
-
-<div align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=abyan29&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1&column=7"
-    alt="GitHub Trophies"
-  />
-</div>
-
-# Contribution Graph
-
-<div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=abyan29&theme=tokyo-night&hide_border=true"
-    alt="Contribution Graph"
-  />
-</div>
-
-# Profile Views
-
-<div align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=abyan29&label=Profile+Views&color=58A6FF&style=for-the-badge"
-    alt="Profile Views"
-  />
-</div>
-
 <img src="https://raw.githubusercontent.com/abyan29/abyan29/output/snake.svg" alt="Snake animation" />
 
 
